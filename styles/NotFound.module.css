@@ -1,0 +1,27 @@
+.wrap {
+  padding-block: var(--space-2xl);
+  max-width: 34rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--step-4);
+  color: var(--moss-strong);
+  margin-top: var(--space-xs);
+}
+
+.copy {
+  margin-top: var(--space-sm);
+  color: var(--ink-soft);
+}
+
+.cta {
+  display: inline-block;
+  margin-top: var(--space-lg);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  padding: 0.75rem 1.4rem;
+  background: var(--moss);
+  color: var(--canvas-raised);
+  border-radius: var(--edge-torn);
+}

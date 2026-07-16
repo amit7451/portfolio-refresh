@@ -1,0 +1,16 @@
+.stage {
+  margin-left: var(--nav-width);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 900px) {
+  .stage {
+    margin-left: 0;
+  }
+}
+
+.main {
+  flex: 1;
+}

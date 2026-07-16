@@ -1,0 +1,111 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--space-xl);
+  padding-bottom: var(--space-2xl);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.skillLabel {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--moss-soft);
+  margin-bottom: var(--space-xs);
+}
+
+.skillTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+}
+
+.tag {
+  font-size: var(--step--1);
+  padding: 0.35rem 0.75rem;
+  background: var(--canvas-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--edge-torn);
+  transition: border-color var(--dur-quick) ease, transform var(--dur-quick) ease;
+}
+
+.tag:hover {
+  border-color: var(--clay);
+  transform: translateY(-2px);
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.card {
+  background: var(--canvas-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--edge-torn);
+  padding: var(--space-md);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  color: var(--moss-strong);
+  margin-bottom: var(--space-sm);
+}
+
+.eduList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.eduItem:not(:last-child) {
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px dashed var(--line);
+}
+
+.eduCredential {
+  font-weight: 600;
+}
+
+.eduSchool {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+  margin-top: 0.2rem;
+}
+
+.eduMeta {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--moss-soft);
+  margin-top: 0.3rem;
+}
+
+.certList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  font-size: var(--step--1);
+}
+
+.certList a {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.certList a:hover {
+  color: var(--clay-strong);
+  border-color: var(--clay);
+}

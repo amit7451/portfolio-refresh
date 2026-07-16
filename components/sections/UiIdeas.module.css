@@ -1,0 +1,107 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--space-md);
+  padding-bottom: var(--space-2xl);
+}
+
+.tile {
+  background: var(--canvas-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--edge-torn);
+  padding: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  transition: transform var(--dur-quick) var(--ease-trail);
+}
+
+.tile:hover {
+  transform: translateY(-3px);
+}
+
+.tileThumb {
+  aspect-ratio: 16 / 10;
+  border-radius: 6px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--canvas-sunken),
+    var(--canvas-sunken) 10px,
+    var(--canvas) 10px,
+    var(--canvas) 20px
+  );
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+
+.tileTitle {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin-top: var(--space-2xs);
+}
+
+.tileNote {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+
+.tileTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3xs);
+  margin-top: var(--space-2xs);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+}
+
+.tileTags li {
+  padding: 0.15rem 0.5rem;
+  background: var(--lichen-pale);
+  color: var(--moss-strong);
+  border-radius: 999px;
+}
+
+.uploadTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2xs);
+  min-height: 12rem;
+  border: 2px dashed var(--line-strong);
+  border-radius: var(--edge-torn);
+  color: var(--moss-soft);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  text-align: center;
+  cursor: not-allowed;
+  padding: var(--space-md);
+}
+
+.uploadIcon {
+  font-size: var(--step-3);
+  color: var(--clay);
+  line-height: 1;
+}
+
+.uploadDummy {
+  font-size: 0.65rem;
+  opacity: 0.7;
+}
+
+.viewAll {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+}
+
+.viewAll a {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.viewAll a:hover {
+  color: var(--clay-strong);
+  border-color: var(--clay);
+}

@@ -1,0 +1,49 @@
+.heading {
+  max-width: 42rem;
+  margin-bottom: var(--space-lg);
+}
+
+.title {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  font-weight: 600;
+  color: var(--moss-strong);
+  margin-top: var(--space-2xs);
+  line-height: 1.15;
+}
+
+.underline {
+  display: block;
+  width: 92%;
+  height: 0.6em;
+  margin-top: -0.15em;
+}
+
+.underline path {
+  fill: none;
+  stroke: var(--clay);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+}
+
+.underline path[data-drawn="true"] {
+  animation: draw-line 900ms var(--ease-trail) 200ms forwards;
+}
+
+.lede {
+  margin-top: var(--space-sm);
+  font-size: var(--step-1);
+  color: var(--ink-soft);
+  max-width: 38rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .underline path[data-drawn="true"] {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

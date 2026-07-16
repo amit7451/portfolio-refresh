@@ -1,0 +1,159 @@
+.wrap {
+  position: fixed;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 2rem);
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-xs);
+}
+
+.fab {
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--edge-leaf);
+  background: var(--canvas-raised);
+  border: 1.5px solid var(--line-strong);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--dur-quick) var(--ease-trail), box-shadow var(--dur-quick) ease;
+}
+
+.fab:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+}
+
+.glyphBounce {
+  animation: sway 4.5s var(--ease-trail) infinite;
+  transform-origin: 50% 85%;
+}
+
+.panel {
+  width: min(21rem, 86vw);
+  max-height: min(32rem, 70vh);
+  display: flex;
+  flex-direction: column;
+  background: var(--canvas-raised);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--edge-torn);
+  box-shadow: var(--shadow-lift);
+  overflow: hidden;
+  animation: soft-pop var(--dur-quick) var(--ease-trail);
+}
+
+.panelHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-xs) var(--space-sm);
+  background: var(--moss);
+  color: var(--canvas-raised);
+}
+
+.panelHeadTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.closeBtn {
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--canvas-raised);
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.message {
+  max-width: 85%;
+  padding: var(--space-2xs) var(--space-xs);
+  border-radius: var(--edge-torn);
+  font-size: var(--step--1);
+  line-height: 1.5;
+}
+
+.message[data-from="bot"] {
+  align-self: flex-start;
+  background: var(--lichen-pale);
+  color: var(--moss-strong);
+}
+
+.message[data-from="user"] {
+  align-self: flex-end;
+  background: var(--clay);
+  color: var(--canvas-raised);
+}
+
+.prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3xs);
+  padding: 0 var(--space-sm) var(--space-2xs);
+}
+
+.promptChip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-soft);
+  transition: background var(--dur-quick) ease, color var(--dur-quick) ease;
+}
+
+.promptChip:hover {
+  background: var(--moss);
+  color: var(--canvas-raised);
+}
+
+.composer {
+  display: flex;
+  gap: var(--space-2xs);
+  padding: var(--space-xs) var(--space-sm);
+  border-top: 1px solid var(--line);
+}
+
+.composer input {
+  flex: 1;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--canvas);
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+}
+
+.composer button {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--moss);
+  color: var(--canvas-raised);
+  font-size: 1.05rem;
+}
+
+.disclaimer {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-align: center;
+  color: var(--ink-soft);
+  padding-bottom: var(--space-2xs);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glyphBounce {
+    animation: none;
+  }
+}

@@ -1,0 +1,102 @@
+/*
+  DESIGN TOKENS
+  -------------
+  Theme: "Field Trail" — a naturalist's field journal for a software
+  engineer. Every color, type role and spacing step lives here so the
+  rest of the app never hardcodes a raw value. Swap a token here and it
+  ripples through the whole site.
+*/
+
+:root {
+  /* ---- Palette -------------------------------------------------- */
+  /* Parchment: warm khaki-cream page ground, not a pink-cream. */
+  --canvas: #eae3cf;
+  --canvas-raised: #f4efe0;
+  --canvas-sunken: #ded5b8;
+
+  /* Ink: near-black warm brown, used for all body text. */
+  --ink: #241f19;
+  --ink-soft: #4a4136;
+
+  /* Moss: deep forest green, the primary structural color. */
+  --moss: #3c4a37;
+  --moss-strong: #263021;
+  --moss-soft: #5c6d54;
+
+  /* Lichen: mid sage, used for secondary UI and hover washes. */
+  --lichen: #8b9574;
+  --lichen-pale: #d9dcc4;
+
+  /* Clay: muted burnt-clay accent — used sparingly for emphasis only. */
+  --clay: #a1552c;
+  --clay-strong: #7c3f1f;
+
+  /* Bloom: dusty wildflower pink, the rarest accent (link hovers, tags). */
+  --bloom: #b96b74;
+
+  /* Structural lines / shadows, always derived from ink, never pure grey. */
+  --line: rgba(36, 31, 25, 0.16);
+  --line-strong: rgba(36, 31, 25, 0.32);
+  --shadow-soft: 0 12px 32px rgba(38, 48, 33, 0.14);
+  --shadow-lift: 0 20px 44px rgba(38, 48, 33, 0.22);
+
+  /* ---- Typography ------------------------------------------------ */
+  --font-display: "Fraunces", "Iowan Old Style", ui-serif, serif;
+  --font-body: "Archivo", "Segoe UI", ui-sans-serif, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --step--1: clamp(0.78rem, 0.75rem + 0.15vw, 0.86rem);
+  --step-0: clamp(1rem, 0.95rem + 0.25vw, 1.1rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.45vw, 1.4rem);
+  --step-2: clamp(1.5rem, 1.3rem + 0.85vw, 1.9rem);
+  --step-3: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  --step-4: clamp(2.6rem, 1.9rem + 2.8vw, 4.2rem);
+  --step-5: clamp(3.2rem, 2.1rem + 4.6vw, 6rem);
+
+  /* ---- Spacing (loosely 8px-based, but named for rhythm, not px) - */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1.25rem;
+  --space-md: 2rem;
+  --space-lg: 3.25rem;
+  --space-xl: 5rem;
+  --space-2xl: 8rem;
+
+  /* ---- Shape ------------------------------------------------------ */
+  /* Organic, uneven "torn paper" radius — deliberately not a uniform
+     border-radius on all four corners, so cards never read as generic
+     rounded rectangles. */
+  --edge-torn: 3px 14px 5px 16px / 14px 5px 16px 4px;
+  --edge-leaf: 46% 54% 61% 39% / 45% 47% 53% 55%;
+
+  --nav-width: 5.5rem;
+  --nav-width-open: 15.5rem;
+  --content-max: 74rem;
+
+  --ease-trail: cubic-bezier(0.22, 0.68, 0.32, 1);
+  --dur-quick: 180ms;
+  --dur-slow: 620ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* The journal is deliberately a single, considered daylight mood.
+     Rather than inverting to a generic dark mode, we keep the paper
+     warm but deepen it slightly for late-night reading comfort. */
+  :root {
+    --canvas: #211d18;
+    --canvas-raised: #2a251e;
+    --canvas-sunken: #17140f;
+    --ink: #ece5d3;
+    --ink-soft: #c9c0aa;
+    --moss: #a9c19a;
+    --moss-strong: #cfe0c4;
+    --moss-soft: #7e9271;
+    --lichen: #7c8b6c;
+    --lichen-pale: #3a4234;
+    --line: rgba(236, 229, 211, 0.16);
+    --line-strong: rgba(236, 229, 211, 0.32);
+    --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.35);
+    --shadow-lift: 0 20px 44px rgba(0, 0, 0, 0.45);
+  }
+}
